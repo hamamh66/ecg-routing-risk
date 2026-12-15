@@ -1,0 +1,8 @@
+{
+ "title": "Selective ECG classification across sampling rates",
+ "description": "Software for exact selective risk calibration under case-dependent routing across three ECG processing pipelines. Includes two executed notebooks, archived models and predictions, verification scripts, and aggregate results from PTB-XL v1.0.3. Raw waveforms are obtained separately from PhysioNet. For research use.",
+ "creators": [{"name":"Hamam, Habib","affiliation":"Université de Moncton"}],
+ "upload_type":"software",
+ "license":"mit",
+ "keywords":["ECG","selective classification","PTB-XL","risk control","signal processing"]
+}

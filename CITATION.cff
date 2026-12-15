@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the analysis."
+title: "Selective ECG classification across sampling rates"
+type: software
+authors:
+  - family-names: Hamam
+    given-names: Habib
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/hamamh66/ecg-routing-risk"

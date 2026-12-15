@@ -1,0 +1,14 @@
+Outputs/
+Datasets/
+cohort_*/
+*.pt
+*.npz
+*.dat
+*.hea
+*.csv
+*.zip
+!Analysis.zip
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
